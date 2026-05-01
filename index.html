@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BT Gaming - BGMI Esports Team</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <i class="fas fa-gamepad"></i>
+                <span>BT</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#roster" class="nav-link">Roster</a></li>
+                <li><a href="#sensitivity" class="nav-link">Sensitivities</a></li>
+                <li><a href="#discord" class="nav-link">Discord</a></li>
+                <li><a href="#roadmap" class="nav-link">Roadmap</a></li>
+                <li><a href="#join" class="nav-link">Join</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="stars"></div>
+        <div class="hero-content">
+            <div class="hero-animation">
+                <h1 class="hero-title">BT GAMING</h1>
+                <p class="hero-tagline">Rise from T3 to T2</p>
+                <p class="hero-subtitle">Elite BGMI Esports Organization | India</p>
+            </div>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('join')">Join Team</button>
+                <button class="btn btn-secondary" onclick="window.open('https://discord.gg/example', '_blank')">
+                    <i class="fab fa-discord"></i> Join Discord
+                </button>
+            </div>
+        </div>
+        <div class="hero-particles"></div>
+    </section>
+
+    <!-- BGMI Roster Section -->
+    <section id="roster" class="roster">
+        <div class="container">
+            <h2 class="section-title">BGMI ROSTER</h2>
+            <p class="section-subtitle">Meet Our Elite Squad</p>
+            <div class="roster-grid">
+                <!-- Player Card 1 -->
+                <div class="player-card">
+                    <div class="player-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <div class="player-info">
+                        <h3 class="player-name">BTxTHAKUr</h3>
+                        <p class="player-role">IGL <span class="role-badge">In-Game Leader</span></p>
+                        <div class="player-stats">
+                            <div class="stat">
+                                <span class="stat-label">K/D Ratio</span>
+                                <span class="stat-value">4.2</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Rank</span>
+                                <span class="stat-value">Ace</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Player Card 2 -->
+                <div class="player-card">
+                    <div class="player-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <div class="player-info">
+                        <h3 class="player-name">BTxbot</h3>
+                        <p class="player-role">Assaulter <span class="role-badge">Aggressive</span></p>
+                        <div class="player-stats">
+                            <div class="stat">
+                                <span class="stat-label">K/D Ratio</span>
+                                <span class="stat-value">5.1</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Rank</span>
+                                <span class="stat-value">Ace</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Player Card 3 -->
+                <div class="player-card">
+                    <div class="player-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <div class="player-info">
+                        <h3 class="player-name">BTxZypher</h3>
+                        <p class="player-role">Fragger <span class="role-badge">Elite Fragger</span></p>
+                        <div class="player-stats">
+                            <div class="stat">
+                                <span class="stat-label">K/D Ratio</span>
+                                <span class="stat-value">3.8</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Rank</span>
+                                <span class="stat-value">Ace</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Player Card 4 -->
+                <div class="player-card">
+                    <div class="player-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <div class="player-info">
+                        <h3 class="player-name">BTxApex</h3>
+                        <p class="player-role">Scout <span class="role-badge">Recon Specialist</span></p>
+                        <div class="player-stats">
+                            <div class="stat">
+                                <span class="stat-label">K/D Ratio</span>
+                                <span class="stat-value">4.7</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Rank</span>
+                                <span class="stat-value">Ace</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sensitivity Section -->
+    <section id="sensitivity" class="sensitivity">
+        <div class="container">
+            <h2 class="section-title">LOLZZZ GAMING SENSITIVITIES</h2>
+            <p class="section-subtitle">Professional BGMI Sensitivity Settings - Tested & Optimized</p>
+            
+            <div class="sensitivity-grid">
+                <div class="sensitivity-card">
+                    <div class="sensitivity-category">📷 Camera Sensitivity (Free Look)</div>
+                    <div class="sens-item">
+                        <span class="sens-label">TPP (Character, Vehicle)</span>
+                        <span class="sens-value">100%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">Camera</span>
+                        <span class="sens-value">95%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">FPP (Character)</span>
+                        <span class="sens-value">70%</span>
+                    </div>
+                </div>
+
+                <div class="sensitivity-card">
+                    <div class="sensitivity-category">🎯 Camera Sensitivity (Scope)</div>
+                    <div class="sens-item">
+                        <span class="sens-label">TPP No Scope</span>
+                        <span class="sens-value">73%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">FPP No Scope</span>
+                        <span class="sens-value">89%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">Red Dot / Holo / Iron Sight</span>
+                        <span class="sens-value">20%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">2x Scope</span>
+                        <span class="sens-value">30%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">3x Scope</span>
+                        <span class="sens-value">12%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">4x Scope</span>
+                        <span class="sens-value">7%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">6x Scope</span>
+                        <span class="sens-value">18%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">8x Scope</span>
+                        <span class="sens-value">18%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">TPP Aim</span>
+                        <span class="sens-value">99%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">FPP Aim</span>
+                        <span class="sens-value">22%</span>
+                    </div>
+                </div>
+
+                <div class="sensitivity-card">
+                    <div class="sensitivity-category">🎪 ADS Sensitivity</div>
+                    <div class="sens-item">
+                        <span class="sens-label">TPP No Scope</span>
+                        <span class="sens-value">75%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">FPP No Scope</span>
+                        <span class="sens-value">88%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">Red Dot / Holo / Iron Sight</span>
+                        <span class="sens-value">1%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">2x Scope</span>
+                        <span class="sens-value">1%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">3x Scope</span>
+                        <span class="sens-value">1%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">4x Scope</span>
+                        <span class="sens-value">1%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">6x Scope</span>
+                        <span class="sens-value">12%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">8x Scope</span>
+                        <span class="sens-value">10%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">TPP Aim</span>
+                        <span class="sens-value">35%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">FPP Aim</span>
+                        <span class="sens-value">30%</span>
+                    </div>
+                </div>
+
+                <div class="sensitivity-card">
+                    <div class="sensitivity-category">🕹️ Gyroscope Sensitivity</div>
+                    <div class="sens-item">
+                        <span class="sens-label">TPP No Scope</span>
+                        <span class="sens-value">300%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">FPP No Scope</span>
+                        <span class="sens-value">300%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">Red Dot / Holo / Iron Sight</span>
+                        <span class="sens-value">300%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">2x Scope</span>
+                        <span class="sens-value">300%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">3x Scope</span>
+                        <span class="sens-value">270%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">4x Scope</span>
+                        <span class="sens-value">270%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">6x Scope</span>
+                        <span class="sens-value">60%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">8x Scope</span>
+                        <span class="sens-value">60%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">TPP Aim</span>
+                        <span class="sens-value">30%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">FPP Aim</span>
+                        <span class="sens-value">20%</span>
+                    </div>
+                </div>
+
+                <div class="sensitivity-card">
+                    <div class="sensitivity-category">⚡ ADS Gyroscope Sensitivity</div>
+                    <div class="sens-item">
+                        <span class="sens-label">TPP No Scope</span>
+                        <span class="sens-value">300%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">FPP No Scope</span>
+                        <span class="sens-value">270%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">Red Dot / Holo / Iron Sight</span>
+                        <span class="sens-value">300%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">2x Scope</span>
+                        <span class="sens-value">300%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">3x Scope</span>
+                        <span class="sens-value">200%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">4x Scope</span>
+                        <span class="sens-value">200%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">6x Scope</span>
+                        <span class="sens-value">183%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">8x Scope</span>
+                        <span class="sens-value">43%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">TPP Aim</span>
+                        <span class="sens-value">200%</span>
+                    </div>
+                    <div class="sens-item">
+                        <span class="sens-label">FPP Aim</span>
+                        <span class="sens-value">200%</span>
+                    </div>
+                </div>
+            </div>
+
+            <button class="copy-all-btn" onclick="copyAllSensitivity()">
+                <i class="fas fa-copy"></i> Copy All Settings
+            </button>
+        </div>
+    </section>
+
+    <!-- Discord Section -->
+    <section id="discord" class="discord">
+        <div class="container">
+            <h2 class="section-title">JOIN OUR DISCORD</h2>
+            <p class="section-subtitle">Connect with the BT Gaming Community</p>
+            
+            <div class="discord-servers">
+                <!-- Main Server -->
+                <div class="discord-card">
+                    <div class="discord-icon">
+                        <i class="fab fa-discord"></i>
+                    </div>
+                    <h3>BT Gaming Server</h3>
+                    <p>General announcements, team updates, and community chat</p>
+                    <button class="btn btn-primary" onclick="window.open('https://discord.gg/fdWRGAcFt', '_blank')">
+                        Join Server
+                    </button>
+                </div>
+
+                <!-- Scrims Server -->
+                <div class="discord-card">
+                    <div class="discord-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>OSM Battleground</h3>
+                    <p>Find scrim partners, matchmaking, and competitive gameplay</p>
+                    <button class="btn btn-primary" onclick="window.open('https://discord.gg/Raaax9a64', '_blank')">
+                        Join Server
+                    </button>
+                </div>
+
+                <!-- Practice Server -->
+                <div class="discord-card">
+                    <div class="discord-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Tourtuga Gaming</h3>
+                    <p>Training, coaching, and skill development sessions</p>
+                    <button class="btn btn-primary" onclick="window.open('https://discord.gg/tortuga', '_blank')">
+                        Join Server
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap Section -->
+    <section id="roadmap" class="roadmap">
+        <div class="container">
+            <h2 class="section-title">T3 TO T2 ROADMAP</h2>
+            <p class="section-subtitle">Our Journey to Pro Esports</p>
+            
+            <div class="roadmap-timeline">
+                <!-- Step 1 -->
+                <div class="roadmap-step">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Build Roster</h3>
+                    <p>Assemble elite players with proven track records and team chemistry</p>
+                    <span class="step-status completed">✓ Completed</span>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="roadmap-step">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Daily Scrims</h3>
+                    <p>Organize and participate in daily scrim matches for practice</p>
+                    <span class="step-status in-progress">⚡ In Progress</span>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="roadmap-step">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>T3 Tournaments</h3>
+                    <p>Compete in T3 level tournaments to build reputation</p>
+                    <span class="step-status pending">⏳ Upcoming</span>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="roadmap-step">
+                    <div class="step-number">4</div>
+                    <div class="step-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Gain Recognition</h3>
+                    <p>Build fan base and get recognized in the esports community</p>
+                    <span class="step-status pending">⏳ Upcoming</span>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="roadmap-step">
+                    <div class="step-number">5</div>
+                    <div class="step-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3>T2 Qualifiers</h3>
+                    <p>Enter and qualify for T2 esports tournaments</p>
+                    <span class="step-status pending">⏳ Upcoming</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- T1 Pro Player Sensitivity Section -->
+    <section id="pro-sensitivity" class="pro-sensitivity">
+        <div class="container">
+            <h2 class="section-title">🎯 T1 PRO PLAYER SENSITIVITY (BGMI)</h2>
+            <p class="section-subtitle">Best BGMI Sensitivity Settings Inspired by Professional Players</p>
+            <p class="section-note">*These are optimized pro-style sensitivities, not exact official values. Tested on mid-range devices (OnePlus Nord CE 4)</p>
+            
+            <div class="pro-players-grid">
+                <!-- Jonathan Gaming -->
+                <div class="pro-player-card">
+                    <div class="pro-header">
+                        <h3>👑 Jonathan Gaming</h3>
+                        <p class="playstyle">Aggressive pusher | Close-range beast | Fast reflexes</p>
+                    </div>
+                    <div class="sensitivity-table">
+                        <div class="table-row">
+                            <span class="label">TPP No Scope</span>
+                            <span class="value">42</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">Red Dot</span>
+                            <span class="value">38</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">2x Scope</span>
+                            <span class="value">32</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">3x Scope</span>
+                            <span class="value">28</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">4x Scope</span>
+                            <span class="value">24</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">6x Scope</span>
+                            <span class="value">18</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">8x Scope</span>
+                            <span class="value">14</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">ADS Sensitivity</span>
+                            <span class="value">40</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">Gyroscope</span>
+                            <span class="value">38</span>
+                        </div>
+                    </div>
+                    <button class="copy-sens-btn" onclick="copySensitivityProfile('Jonathan Gaming', {tpp: 42, red: 38, x2: 32, x3: 28, x4: 24, x6: 18, x8: 14, ads: 40, gyro: 38})">
+                        <i class="fas fa-copy"></i> Copy Setup
+                    </button>
+                </div>
+
+                <!-- Lolzzz Gaming -->
+                <div class="pro-player-card">
+                    <div class="pro-header">
+                        <h3>🎮 Lolzzz Gaming</h3>
+                        <p class="playstyle">Balanced player | Strategic rotations | High IQ plays</p>
+                    </div>
+                    <div class="sensitivity-table">
+                        <div class="table-row">
+                            <span class="label">TPP No Scope</span>
+                            <span class="value">38</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">Red Dot</span>
+                            <span class="value">35</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">2x Scope</span>
+                            <span class="value">30</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">3x Scope</span>
+                            <span class="value">26</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">4x Scope</span>
+                            <span class="value">22</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">6x Scope</span>
+                            <span class="value">16</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">8x Scope</span>
+                            <span class="value">12</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">ADS Sensitivity</span>
+                            <span class="value">36</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">Gyroscope</span>
+                            <span class="value">34</span>
+                        </div>
+                    </div>
+                    <button class="copy-sens-btn" onclick="copySensitivityProfile('Lolzzz Gaming', {tpp: 38, red: 35, x2: 30, x3: 26, x4: 22, x6: 16, x8: 12, ads: 36, gyro: 34})">
+                        <i class="fas fa-copy"></i> Copy Setup
+                    </button>
+                </div>
+
+                <!-- Spower -->
+                <div class="pro-player-card">
+                    <div class="pro-header">
+                        <h3>⚡ Spower</h3>
+                        <p class="playstyle">Precision shooter | Gyro master | Spray control king</p>
+                    </div>
+                    <div class="sensitivity-table">
+                        <div class="table-row">
+                            <span class="label">TPP No Scope</span>
+                            <span class="value">40</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">Red Dot</span>
+                            <span class="value">37</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">2x Scope</span>
+                            <span class="value">31</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">3x Scope</span>
+                            <span class="value">27</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">4x Scope</span>
+                            <span class="value">23</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">6x Scope</span>
+                            <span class="value">17</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">8x Scope</span>
+                            <span class="value">13</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">ADS Sensitivity</span>
+                            <span class="value">38</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">Gyroscope</span>
+                            <span class="value">40</span>
+                        </div>
+                    </div>
+                    <button class="copy-sens-btn" onclick="copySensitivityProfile('Spower', {tpp: 40, red: 37, x2: 31, x3: 27, x4: 23, x6: 17, x8: 13, ads: 38, gyro: 40})">
+                        <i class="fas fa-copy"></i> Copy Setup
+                    </button>
+                </div>
+
+                <!-- Admino -->
+                <div class="pro-player-card">
+                    <div class="pro-header">
+                        <h3>🛡️ Admino</h3>
+                        <p class="playstyle">Support player | Team coordinator | Methodical gameplay</p>
+                    </div>
+                    <div class="sensitivity-table">
+                        <div class="table-row">
+                            <span class="label">TPP No Scope</span>
+                            <span class="value">36</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">Red Dot</span>
+                            <span class="value">33</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">2x Scope</span>
+                            <span class="value">28</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">3x Scope</span>
+                            <span class="value">24</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">4x Scope</span>
+                            <span class="value">20</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">6x Scope</span>
+                            <span class="value">15</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">8x Scope</span>
+                            <span class="value">11</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">ADS Sensitivity</span>
+                            <span class="value">34</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">Gyroscope</span>
+                            <span class="value">32</span>
+                        </div>
+                    </div>
+                    <button class="copy-sens-btn" onclick="copySensitivityProfile('Admino', {tpp: 36, red: 33, x2: 28, x3: 24, x4: 20, x6: 15, x8: 11, ads: 34, gyro: 32})">
+                        <i class="fas fa-copy"></i> Copy Setup
+                    </button>
+                </div>
+
+                <!-- Top -->
+                <div class="pro-player-card">
+                    <div class="pro-header">
+                        <h3>🏆 Top</h3>
+                        <p class="playstyle">All-rounder | Clutch player | High consistency</p>
+                    </div>
+                    <div class="sensitivity-table">
+                        <div class="table-row">
+                            <span class="label">TPP No Scope</span>
+                            <span class="value">39</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">Red Dot</span>
+                            <span class="value">36</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">2x Scope</span>
+                            <span class="value">31</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">3x Scope</span>
+                            <span class="value">27</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">4x Scope</span>
+                            <span class="value">23</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">6x Scope</span>
+                            <span class="value">17</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">8x Scope</span>
+                            <span class="value">13</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">ADS Sensitivity</span>
+                            <span class="value">37</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">Gyroscope</span>
+                            <span class="value">36</span>
+                        </div>
+                    </div>
+                    <button class="copy-sens-btn" onclick="copySensitivityProfile('Top', {tpp: 39, red: 36, x2: 31, x3: 27, x4: 23, x6: 17, x8: 13, ads: 37, gyro: 36})">
+                        <i class="fas fa-copy"></i> Copy Setup
+                    </button>
+                </div>
+
+                <!-- Dok -->
+                <div class="pro-player-card">
+                    <div class="pro-header">
+                        <h3>🎯 Dok</h3>
+                        <p class="playstyle">Sniper specialist | Long-range expert | Patient player</p>
+                    </div>
+                    <div class="sensitivity-table">
+                        <div class="table-row">
+                            <span class="label">TPP No Scope</span>
+                            <span class="value">35</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">Red Dot</span>
+                            <span class="value">32</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">2x Scope</span>
+                            <span class="value">27</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">3x Scope</span>
+                            <span class="value">23</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">4x Scope</span>
+                            <span class="value">19</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">6x Scope</span>
+                            <span class="value">14</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">8x Scope</span>
+                            <span class="value">10</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">ADS Sensitivity</span>
+                            <span class="value">32</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="label">Gyroscope</span>
+                            <span class="value">30</span>
+                        </div>
+                    </div>
+                    <button class="copy-sens-btn" onclick="copySensitivityProfile('Dok', {tpp: 35, red: 32, x2: 27, x3: 23, x4: 19, x6: 14, x8: 10, ads: 32, gyro: 30})">
+                        <i class="fas fa-copy"></i> Copy Setup
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap: T3 to T1 Section -->
+    <section id="t3-to-t1-roadmap" class="t3-t1-roadmap">
+        <div class="container">
+            <h2 class="section-title">📈 ROADMAP: From T3 to T1 Esports Player</h2>
+            <p class="section-subtitle">Complete Guide to Becoming a Professional BGMI Player</p>
+            
+            <div class="stage-container">
+                <!-- T3 Stage -->
+                <div class="stage-card stage-t3">
+                    <div class="stage-header">
+                        <span class="stage-badge">STAGE 1</span>
+                        <h3>🟡 T3 Level (Beginner Competitive)</h3>
+                    </div>
+                    
+                    <div class="stage-content">
+                        <div class="stage-section">
+                            <h4>🎯 Skills to Master</h4>
+                            <ul>
+                                <li>Basic aim & crosshair placement</li>
+                                <li>Recoil control & spray patterns</li>
+                                <li>Sensitivity testing & customization</li>
+                                <li>Map awareness (hot drops, rotations)</li>
+                                <li>Basic looting strategy</li>
+                            </ul>
+                        </div>
+
+                        <div class="stage-section">
+                            <h4>📅 Daily Routine (2–3 hours)</h4>
+                            <ul>
+                                <li>30 min - Aim training (TDM, practice range)</li>
+                                <li>1 hour - Classic matches (focus on consistency)</li>
+                                <li>30-45 min - Small scrims / Ranked matches</li>
+                                <li>15 min - Review mistakes & sensitivity tweaks</li>
+                            </ul>
+                        </div>
+
+                        <div class="stage-section">
+                            <h4>❌ Mistakes to Avoid</h4>
+                            <ul>
+                                <li>Changing sensitivity too frequently</li>
+                                <li>Playing without headphones (sound cues matter)</li>
+                                <li>Neglecting basic positioning</li>
+                                <li>Hot dropping every game (learn rotations)</li>
+                                <li>Playing on bad frames or lag</li>
+                            </ul>
+                        </div>
+
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 33%;">T3 → T2 (300-500 matches)</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- T2 Stage -->
+                <div class="stage-card stage-t2">
+                    <div class="stage-header">
+                        <span class="stage-badge">STAGE 2</span>
+                        <h3>🟠 T2 Level (Semi-Pro)</h3>
+                    </div>
+                    
+                    <div class="stage-content">
+                        <div class="stage-section">
+                            <h4>🎯 Skills to Master</h4>
+                            <ul>
+                                <li>Advanced game sense & decision-making</li>
+                                <li>Team rotations & callouts</li>
+                                <li>Mid-game strategy & positioning</li>
+                                <li>Peeking & pre-aiming techniques</li>
+                                <li>Counter-strategies for popular rotations</li>
+                            </ul>
+                        </div>
+
+                        <div class="stage-section">
+                            <h4>📅 Daily Routine (3–5 hours)</h4>
+                            <ul>
+                                <li>45 min - Aim drills (TDM, 1v1 with teammates)</li>
+                                <li>2–3 hours - T2 custom room scrims</li>
+                                <li>1 hour - Team strategy discussion & VOD review</li>
+                                <li>30 min - Ranked matches for consistency</li>
+                            </ul>
+                        </div>
+
+                        <div class="stage-section">
+                            <h4>❌ Mistakes to Avoid</h4>
+                            <ul>
+                                <li>Solo queuing instead of team practice</li>
+                                <li>Inconsistent sensitivity across devices</li>
+                                <li>Ego plays without team coordination</li>
+                                <li>Ignoring post-match analysis</li>
+                                <li>Playing tired (recovery is crucial)</li>
+                            </ul>
+                        </div>
+
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 66%;">T2 → T1 (500-1000+ matches)</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- T1 Stage -->
+                <div class="stage-card stage-t1">
+                    <div class="stage-header">
+                        <span class="stage-badge">STAGE 3</span>
+                        <h3>🔴 T1 Level (Professional)</h3>
+                    </div>
+                    
+                    <div class="stage-content">
+                        <div class="stage-section">
+                            <h4>🎯 Skills to Master</h4>
+                            <ul>
+                                <li>Elite-level strategy & macro gameplay</li>
+                                <li>Tournament-ready mental toughness</li>
+                                <li>Advanced communication & callouts</li>
+                                <li>Meta understanding & adaptation</li>
+                                <li>Leadership & in-game shotcalling</li>
+                            </ul>
+                        </div>
+
+                        <div class="stage-section">
+                            <h4>📅 Daily Routine (5–8 hours)</h4>
+                            <ul>
+                                <li>1 hour - Advanced aim refinement</li>
+                                <li>3–4 hours - High-level scrims & tournaments</li>
+                                <li>1–2 hours - Team strategy sessions</li>
+                                <li>1 hour - Gameplay analysis & VOD review</li>
+                                <li>Mental training & fitness</li>
+                            </ul>
+                        </div>
+
+                        <div class="stage-section">
+                            <h4>❌ Mistakes to Avoid</h4>
+                            <ul>
+                                <li>Complacency or overconfidence</li>
+                                <li>Neglecting physical health</li>
+                                <li>Poor communication under pressure</li>
+                                <li>Not adapting to meta changes</li>
+                                <li>Team conflicts affecting gameplay</li>
+                            </ul>
+                        </div>
+
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 100%;">✓ Professional Esports Player</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="roadmap-tips">
+                <h3>💡 Pro Tips for Your Journey</h3>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <i class="fas fa-dumbbell"></i>
+                        <h4>Consistency is Key</h4>
+                        <p>Play daily with the same sensitivity and settings. Your muscle memory needs 100+ hours to adapt.</p>
+                    </div>
+                    <div class="tip-card">
+                        <i class="fas fa-users"></i>
+                        <h4>Find Your Team</h4>
+                        <p>Solo grinding has limits. Find 3 teammates with similar goals for scrim practice and tournaments.</p>
+                    </div>
+                    <div class="tip-card">
+                        <i class="fas fa-video"></i>
+                        <h4>Record & Review</h4>
+                        <p>Watch your replays. Identify mistakes, study pro players' strategies, and implement improvements.</p>
+                    </div>
+                    <div class="tip-card">
+                        <i class="fas fa-gamepad"></i>
+                        <h4>Right Equipment</h4>
+                        <p>Invest in a good phone (60+ FPS capable), quality earphones, and a stable internet connection.</p>
+                    </div>
+                    <div class="tip-card">
+                        <i class="fas fa-brain"></i>
+                        <h4>Mental Health</h4>
+                        <p>Burnout is real. Take breaks, exercise, maintain sleep. A healthy mind plays better.</p>
+                    </div>
+                    <div class="tip-card">
+                        <i class="fas fa-trophy"></i>
+                        <h4>Join Tournaments</h4>
+                        <p>Start with online T3 tournaments, then progress to T2 and eventually T1 official esports events.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join Team Section -->
+    <section id="join" class="join-section">
+        <div class="container">
+            <h2 class="section-title">JOIN BT GAMING</h2>
+            <p class="section-subtitle">Apply to be part of our elite roster</p>
+            
+            <div class="form-container">
+                <form id="joinForm" class="join-form">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required placeholder="Your full name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="ign">In-Game Name (IGN) *</label>
+                        <input type="text" id="ign" name="ign" required placeholder="Your BGMI IGN">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="rank">Current Rank *</label>
+                        <select id="rank" name="rank" required>
+                            <option value="">Select your rank</option>
+                            <option value="bronze">Bronze</option>
+                            <option value="silver">Silver</option>
+                            <option value="gold">Gold</option>
+                            <option value="platinum">Platinum</option>
+                            <option value="diamond">Diamond</option>
+                            <option value="elite">Elite</option>
+                            <option value="ace">Ace</option>
+                            <option value="ace-dominator">Ace Dominator</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="experience">Experience Level *</label>
+                        <select id="experience" name="experience" required>
+                            <option value="">Select your experience</option>
+                            <option value="beginner">Beginner (0-1 year)</option>
+                            <option value="intermediate">Intermediate (1-2 years)</option>
+                            <option value="advanced">Advanced (2-3 years)</option>
+                            <option value="professional">Professional (3+ years)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="role">Preferred Role *</label>
+                        <select id="role" name="role" required>
+                            <option value="">Select your role</option>
+                            <option value="igl">IGL (In-Game Leader)</option>
+                            <option value="assaulter">Assaulter</option>
+                            <option value="support">Support</option>
+                            <option value="sniper">Sniper</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="Your WhatsApp number">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Additional Message</label>
+                        <textarea id="message" name="message" placeholder="Tell us about yourself..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large">Submit Application</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>BT GAMING</h4>
+                    <p>Elite BGMI esports organization dedicated to competitive excellence</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#roster">Roster</a></li>
+                        <li><a href="#sensitivity">Sensitivities</a></li>
+                        <li><a href="#roadmap">Roadmap</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" target="_blank" title="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank" title="Discord"><i class="fab fa-discord"></i></a>
+                        <a href="#" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: <a href="mailto:contact@btgaming.in">contact@btgaming.in</a></p>
+                    <p>Discord: <a href="#" target="_blank">Join Server</a></p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 BT GAMING. All rights reserved. | BGMI Esports Team</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>Application Submitted!</h2>
+            <p>Thank you for applying to BT GAMING. We'll review your application and contact you soon via email or WhatsApp.</p>
+            <button class="btn btn-primary" onclick="closeModal()">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
